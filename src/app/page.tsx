@@ -28,7 +28,7 @@ export default async function HomePage() {
             Warung Makan Nusantara
           </h1>
           <p className="mt-1 text-sm text-stone-600">
-            Masakan rumahan hangat, lauk pilihan, dan minuman segar setiap hari.
+            Masakan rumahan hangat, lauk pilihan, dan minuman segar. Buka setiap hari pukul 08.00 – 21.00 WIB.
           </p>
         </div>
 
